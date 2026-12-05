@@ -22,6 +22,11 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
+// Lintang — Penjelajah Antariksa: entrypoint identity for this submission.
+const GAME_TITLE = 'Lintang — Penjelajah Antariksa';
+const GAME_VERSION = '1.0.0';
+console.log(`[lintang] ${GAME_TITLE} v${GAME_VERSION} — handing in game/ and screenshots/`);
+
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
